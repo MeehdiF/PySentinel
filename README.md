@@ -35,3 +35,10 @@ When it asks for a folder path, enter the path you want to check. You can also p
 - datetime
 
 
+Internship
+This project was built during the remote Python internship at SkillMe. Each weekly milestone was reviewed and approved by the SkillMe team.
+
+SkillMe
+Python internship
+
+Verified Proof of Work: www.skill-me-intern.in/portfolio.html?student_id=3418
