@@ -1,0 +1,37 @@
+{
+  "folders": [
+    ".",
+    "~/Documents"
+  ],
+  "disk_space": {
+    "warn_below_percent": 20,
+    "fail_below_percent": 10
+  },
+  "folder_size": {
+    "warn_above_mb": 1024,
+    "fail_above_mb": 2048
+  },
+  "large_files": {
+    "warn_above_mb": 500,
+    "fail_above_mb": 1000
+  },
+  "max_history": 50,
+  "file_age": {
+    "enabled": false,
+    "folder": "~/Backups",
+    "max_age_days": 7
+  },
+  "sites": [
+    "https://www.google.com",
+    "https://github.com",
+    "https://www.wikipedia.org",
+    "https://www.python.org",
+    "https://www.cloudflare.com",
+    "https://this-domain-should-not-exist.invalid"
+  ],
+  "website_monitoring": {
+    "timeout": 5,
+    "slow_response_ms": 1500,
+    "user_agent": "PySentinel/3.0"
+  }
+}

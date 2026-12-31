@@ -1,0 +1,49 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Test and coverage artifacts
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# IDE configuration
+.idea/
+.vscode/
+*.code-workspace
+
+# Operating system metadata
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Runtime data
+uptime.csv
+history.json
