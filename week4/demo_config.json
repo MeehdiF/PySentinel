@@ -1,0 +1,33 @@
+{
+  "folders": [
+    "."
+  ],
+  "disk_space": {
+    "warn_below_percent": 2,
+    "fail_below_percent": 1
+  },
+  "folder_size": {
+    "warn_above_mb": 1024,
+    "fail_above_mb": 2048
+  },
+  "large_files": {
+    "warn_above_mb": 500,
+    "fail_above_mb": 1000
+  },
+  "max_history": 50,
+  "file_age": {
+    "enabled": false,
+    "folder": "~/Backups",
+    "max_age_days": 7
+  },
+  "sites": [
+    "http://127.0.0.1:8765"
+  ],
+  "website_monitoring": {
+    "timeout": 2,
+    "slow_response_ms": 1500,
+    "user_agent": "PySentinel/4.0"
+  },
+  "watch_interval": 10,
+  "alert_threshold": 2
+}
